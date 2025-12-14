@@ -1,0 +1,85 @@
+body {
+	margin: 0;
+	padding: 0;
+	font-family: Arial, sans-serif;
+	background-color: #f0f0f0;
+	color: #333;
+}
+.header {
+	background-color: #8b0000; /* Dark red */
+	color: white;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px;
+}
+.header h1 {
+	margin: 0;
+	font-size: 2em;
+	text-transform: uppercase;
+}
+.header img {
+	width: 50%; /* Adjust based on your image */
+	height: auto;
+}
+.container {
+	display: flex;
+	max-width: 1200px;
+	margin: 0 auto;
+	background-color: #fffaf0; /* Light beige for content area */
+	padding: 20px;
+}
+.nav {
+	width: 20%;
+	padding-right: 20px;
+}
+.nav ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+.nav li {
+	background-color: #8b0000;
+	margin-bottom: 10px;
+	padding: 10px;
+	color: white;
+	font-weight: bold;
+}
+.nav li:first-child {
+	background-color: #a52a2a; /* Slightly lighter red for "Home" */
+}
+.content {
+	width: 80%;
+}
+.profile {
+	margin-bottom: 40px;
+}
+.profile h2 {
+	text-transform: uppercase;
+	margin-bottom: 10px;
+}
+.news {
+	display: flex;
+	justify-content: space-between;
+}
+.news-text {
+	width: 60%;
+}
+.news h2 {
+	text-transform: uppercase;
+	margin-bottom: 10px;
+}
+.news img {
+	width: 35%;
+	height: auto;
+}
+.footer {
+	background-color: #d3d3d3;
+	text-align: center;
+	padding: 10px;
+	margin-top: 20px;
+	font-size: 0.8em;
+}
+.footer small {
+	color: #666;
+}
