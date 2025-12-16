@@ -4,9 +4,9 @@ html {
 
 body {
 	font-family: serif;
-	width: 80%;
+	width: 80vw;
 	position: relative ;
-	left: 10%;
+	left: 10vw;
 }
 
 header {
@@ -25,6 +25,8 @@ header img {
 	margin: 0;
 	text-transform: uppercase;
 	float: left;
+	padding-left: 5vw;
+	padding-top: 4vh;
 }
 
 .bus {
