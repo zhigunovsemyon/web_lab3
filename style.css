@@ -62,7 +62,7 @@ nav li {
 	font-weight: bold;
 }
 
-nav li:first-child {
+.selected_nav {
 	background-color: #a52a2a; 
 }
 
@@ -76,8 +76,9 @@ nav li:first-child {
 }
 
 .news {
-	display: flex;
-	justify-content: space-between;
+	position: relative;
+	margin-left: 17vw;
+	height: 40vh;
 }
 
 .news-text {
@@ -92,6 +93,7 @@ nav li:first-child {
 .news img {
 	width: 35%;
 	height: auto;
+	float: right;
 }
 
 footer {
