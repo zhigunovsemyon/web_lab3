@@ -14,11 +14,11 @@ h2 {
 }
 
 h3 {
-	color: #8b0000; 
+	color: #953d33; 
 }
 
 header {
-	background-color: #8b0000; 
+	background-color: #953d33; 
 	color: white;
 	height: 228px;
 }
@@ -57,7 +57,7 @@ nav ul {
 }
 
 nav li {
-	color: #8b0000;
+	color: #953d33; 
 	padding: 10px 0;
 	position: relative;
 	padding-left: 30px; 
@@ -70,11 +70,11 @@ nav li:before {
 	transform: translateY(-20%);
 	width: 12px;
 	height: 80%;
-	background-color: #8b0000;
+	background-color: #953d33; 
 }
 
 nav li.active {
-	background-color: #8b0000;
+	background-color: #953d33; 
 	color: white;
 	padding: 10px;
 	margin-bottom: 10px; 
