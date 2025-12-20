@@ -51,9 +51,8 @@ header img {
 
 nav ul {
 	list-style-type: none;
-	padding: 10px;
 	margin: 0;
-	width: 200px; 
+	width: 300px; 
 	float: left;
 }
 
@@ -68,8 +67,7 @@ nav li:before {
 	content: "";
 	position: absolute;
 	left: 0;
-	top: 50%;
-	transform: translateY(-50%);
+	transform: translateY(-20%);
 	width: 12px;
 	height: 80%;
 	background-color: #8b0000;
@@ -88,7 +86,7 @@ nav li.active:before {
 }
 
 .content {
-	margin-left: 17vw;
+	margin-left: 25vw;
 }
 
 .profile {
