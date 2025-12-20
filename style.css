@@ -10,7 +10,8 @@ body {
 }
 
 h2 {
-	font-family: sans-serif;
+	font-family: Helvetica, sans-serif;
+	font-weight: normal;
 }
 
 h3 {
@@ -54,6 +55,7 @@ nav ul {
 	margin: 0;
 	width: 300px; 
 	float: left;
+	font-weight: bold;
 }
 
 nav li {
